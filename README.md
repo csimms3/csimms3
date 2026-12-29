@@ -17,10 +17,4 @@ Here are some ideas to get you started:
 
 CS + AI @ UBC (BSc, May 2027). Backend systems, Go, and LLM agents.
 
-Currently on my second internship at SAP (Concur Travel AI), building a Go
-conversational booking agent and statistical recommenders for corporate travel. Previously email
-delivery infrastructure at MailChannels.
-
-Go · TypeScript · Java · Postgres · Docker · Kubernetes
-
 [LinkedIn](https://linkedin.com/in/cmsimms) · csimms01@student.ubc.ca
